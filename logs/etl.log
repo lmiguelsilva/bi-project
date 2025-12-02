@@ -1,0 +1,423 @@
+2025-12-02 11:38:23,339 - INFO - Pipeline ETL iniciado.
+2025-12-02 11:38:23,748 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 11:38:23,748 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 11:38:23,751 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 11:38:24,048 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:38:24,048 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 11:38:25,055 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 11:38:25,055 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 11:38:25,666 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:38:25,666 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 11:38:26,052 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 11:38:26,052 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 11:38:26,225 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 11:38:26,225 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 11:38:26,793 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 11:38:26,794 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 11:38:26,913 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 11:38:26,913 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 11:38:26,945 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 11:38:26,945 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 11:38:26,977 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 11:38:26,977 - INFO - Leitura dos CSVs concluída.
+2025-12-02 11:38:26,978 - INFO - Iniciando transformações básicas.
+2025-12-02 11:38:27,336 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 11:38:27,336 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 11:38:27,337 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 11:38:27,519 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,519 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 11:38:27,593 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,594 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 11:38:27,667 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,667 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 11:38:27,734 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,734 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 11:38:27,807 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,807 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 11:38:27,878 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,878 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 11:38:27,946 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:27,946 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 11:38:28,015 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:28,015 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 11:38:28,092 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:38:28,092 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 11:38:28,093 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 11:46:19,736 - INFO - Pipeline ETL iniciado.
+2025-12-02 11:46:19,861 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 11:46:19,862 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 11:46:19,863 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 11:46:20,082 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:46:20,082 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 11:46:20,919 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 11:46:20,919 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 11:46:21,427 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:46:21,427 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 11:46:21,769 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 11:46:21,770 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 11:46:21,918 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 11:46:21,919 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 11:46:22,444 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 11:46:22,444 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 11:46:22,525 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 11:46:22,526 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 11:46:22,536 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 11:46:22,538 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 11:46:22,542 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 11:46:22,542 - INFO - Leitura dos CSVs concluída.
+2025-12-02 11:46:22,543 - INFO - Iniciando transformações básicas.
+2025-12-02 11:46:22,910 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 11:46:22,910 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 11:46:22,918 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 11:46:23,088 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,098 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 11:46:23,175 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,175 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 11:46:23,241 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,241 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 11:46:23,311 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,312 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 11:46:23,377 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,377 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 11:46:23,455 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,456 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 11:46:23,530 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,531 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 11:46:23,597 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,597 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 11:46:23,675 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:46:23,676 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 11:46:23,676 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 11:58:23,128 - INFO - Pipeline ETL iniciado.
+2025-12-02 11:58:23,254 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 11:58:23,254 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 11:58:23,254 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 11:58:23,509 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:58:23,509 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 11:58:24,398 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 11:58:24,399 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 11:58:24,900 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 11:58:24,900 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 11:58:25,241 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 11:58:25,241 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 11:58:25,387 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 11:58:25,387 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 11:58:25,975 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 11:58:25,975 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 11:58:26,062 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 11:58:26,063 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 11:58:26,073 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 11:58:26,073 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 11:58:26,077 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 11:58:26,078 - INFO - Leitura dos CSVs concluída.
+2025-12-02 11:58:26,078 - INFO - Iniciando transformações básicas.
+2025-12-02 11:58:26,432 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 11:58:26,432 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 11:58:26,432 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 11:58:26,622 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,623 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 11:58:26,703 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,704 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 11:58:26,775 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,775 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 11:58:26,851 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,852 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 11:58:26,927 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,927 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 11:58:26,992 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:26,992 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 11:58:27,077 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:27,077 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 11:58:27,153 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:27,154 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 11:58:27,230 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 11:58:27,230 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 11:58:27,231 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 12:01:21,153 - INFO - Pipeline ETL iniciado.
+2025-12-02 12:01:21,248 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 12:01:21,248 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 12:01:21,248 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 12:01:21,491 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:01:21,491 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 12:01:22,366 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 12:01:22,366 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 12:01:22,881 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:01:22,881 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 12:01:23,217 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 12:01:23,217 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 12:01:23,370 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 12:01:23,371 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 12:01:23,930 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 12:01:23,930 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 12:01:24,007 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 12:01:24,008 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 12:01:24,018 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 12:01:24,018 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 12:01:24,021 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 12:01:24,021 - INFO - Leitura dos CSVs concluída.
+2025-12-02 12:01:24,022 - INFO - Iniciando transformações básicas.
+2025-12-02 12:01:24,344 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 12:01:24,344 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 12:01:24,344 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 12:01:24,501 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,501 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 12:01:24,572 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,572 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 12:01:24,649 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,649 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 12:01:24,723 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,724 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 12:01:24,793 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,793 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 12:01:24,870 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,871 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 12:01:24,941 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:24,941 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 12:01:25,013 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:25,014 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 12:01:25,088 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:01:25,088 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 12:01:25,089 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 12:06:29,943 - INFO - Pipeline ETL iniciado.
+2025-12-02 12:06:30,051 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 12:06:30,051 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 12:06:30,051 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 12:06:30,279 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:06:30,279 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 12:06:31,189 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 12:06:31,192 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 12:06:31,678 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:06:31,687 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 12:06:32,001 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 12:06:32,001 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 12:06:32,145 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 12:06:32,146 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 12:06:32,620 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 12:06:32,621 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 12:06:32,681 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 12:06:32,681 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 12:06:32,691 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 12:06:32,691 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 12:06:32,694 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 12:06:32,695 - INFO - Leitura dos CSVs concluída.
+2025-12-02 12:06:32,695 - INFO - Iniciando transformações básicas.
+2025-12-02 12:06:32,988 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 12:06:32,989 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 12:06:32,989 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 12:06:33,082 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,082 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 12:06:33,151 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,151 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 12:06:33,211 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,211 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 12:06:33,289 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,289 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 12:06:33,365 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,365 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 12:06:33,442 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,442 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 12:06:33,513 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,522 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 12:06:33,589 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,589 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 12:06:33,662 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:06:33,662 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 12:06:33,663 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 12:08:40,335 - INFO - Pipeline ETL iniciado.
+2025-12-02 12:08:40,429 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 12:08:40,429 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 12:08:40,430 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 12:08:40,658 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:08:40,659 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 12:08:41,540 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 12:08:41,540 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 12:08:42,036 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:08:42,036 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 12:08:42,388 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 12:08:42,388 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 12:08:42,532 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 12:08:42,533 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 12:08:43,036 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 12:08:43,036 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 12:08:43,094 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 12:08:43,095 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 12:08:43,104 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 12:08:43,104 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 12:08:43,106 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 12:08:43,106 - INFO - Leitura dos CSVs concluída.
+2025-12-02 12:08:43,106 - INFO - Iniciando transformações básicas.
+2025-12-02 12:08:43,423 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 12:08:43,424 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 12:08:43,424 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 12:08:43,623 - ERROR - Erro ao carregar tabela olist_olist_customers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,623 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 12:08:43,695 - ERROR - Erro ao carregar tabela olist_olist_geolocation_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,696 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 12:08:43,760 - ERROR - Erro ao carregar tabela olist_olist_orders_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,760 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 12:08:43,833 - ERROR - Erro ao carregar tabela olist_olist_order_items_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,834 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 12:08:43,902 - ERROR - Erro ao carregar tabela olist_olist_order_payments_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,902 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 12:08:43,978 - ERROR - Erro ao carregar tabela olist_olist_order_reviews_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:43,978 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 12:08:44,059 - ERROR - Erro ao carregar tabela olist_olist_products_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:44,059 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 12:08:44,129 - ERROR - Erro ao carregar tabela olist_olist_sellers_dataset: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:44,129 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 12:08:44,204 - ERROR - Erro ao carregar tabela olist_product_category_name_translation: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-02 12:08:44,204 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 12:08:44,204 - INFO - Pipeline ETL finalizado com sucesso.
+2025-12-02 12:18:44,879 - INFO - Pipeline ETL iniciado.
+2025-12-02 12:18:44,981 - INFO - Conexão estabelecida com PostgreSQL.
+2025-12-02 12:18:44,982 - INFO - Iniciando leitura dos arquivos CSV.
+2025-12-02 12:18:44,986 - INFO - Lendo arquivo olist_customers_dataset.csv
+2025-12-02 12:18:45,287 - INFO - Arquivo olist_customers_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:18:45,288 - INFO - Lendo arquivo olist_geolocation_dataset.csv
+2025-12-02 12:18:46,271 - INFO - Arquivo olist_geolocation_dataset.csv carregado com sucesso (1000163 linhas).
+2025-12-02 12:18:46,273 - INFO - Lendo arquivo olist_orders_dataset.csv
+2025-12-02 12:18:46,836 - INFO - Arquivo olist_orders_dataset.csv carregado com sucesso (99441 linhas).
+2025-12-02 12:18:46,836 - INFO - Lendo arquivo olist_order_items_dataset.csv
+2025-12-02 12:18:47,283 - INFO - Arquivo olist_order_items_dataset.csv carregado com sucesso (112650 linhas).
+2025-12-02 12:18:47,283 - INFO - Lendo arquivo olist_order_payments_dataset.csv
+2025-12-02 12:18:47,501 - INFO - Arquivo olist_order_payments_dataset.csv carregado com sucesso (103886 linhas).
+2025-12-02 12:18:47,502 - INFO - Lendo arquivo olist_order_reviews_dataset.csv
+2025-12-02 12:18:48,116 - INFO - Arquivo olist_order_reviews_dataset.csv carregado com sucesso (99224 linhas).
+2025-12-02 12:18:48,116 - INFO - Lendo arquivo olist_products_dataset.csv
+2025-12-02 12:18:48,227 - INFO - Arquivo olist_products_dataset.csv carregado com sucesso (32951 linhas).
+2025-12-02 12:18:48,227 - INFO - Lendo arquivo olist_sellers_dataset.csv
+2025-12-02 12:18:48,258 - INFO - Arquivo olist_sellers_dataset.csv carregado com sucesso (3095 linhas).
+2025-12-02 12:18:48,258 - INFO - Lendo arquivo product_category_name_translation.csv
+2025-12-02 12:18:48,288 - INFO - Arquivo product_category_name_translation.csv carregado com sucesso (71 linhas).
+2025-12-02 12:18:48,289 - INFO - Leitura dos CSVs concluída.
+2025-12-02 12:18:48,289 - INFO - Iniciando transformações básicas.
+2025-12-02 12:18:48,625 - INFO - Transformações básicas aplicadas com sucesso.
+2025-12-02 12:18:48,626 - INFO - Iniciando carga das tabelas no PostgreSQL.
+2025-12-02 12:18:48,626 - INFO - Carregando tabela olist_olist_customers_dataset
+2025-12-02 12:18:53,120 - INFO - Tabela olist_olist_customers_dataset carregada com sucesso.
+2025-12-02 12:18:53,120 - INFO - Carregando tabela olist_olist_geolocation_dataset
+2025-12-02 12:19:34,880 - INFO - Tabela olist_olist_geolocation_dataset carregada com sucesso.
+2025-12-02 12:19:34,880 - INFO - Carregando tabela olist_olist_orders_dataset
+2025-12-02 12:19:41,966 - INFO - Tabela olist_olist_orders_dataset carregada com sucesso.
+2025-12-02 12:19:41,966 - INFO - Carregando tabela olist_olist_order_items_dataset
+2025-12-02 12:19:48,538 - INFO - Tabela olist_olist_order_items_dataset carregada com sucesso.
+2025-12-02 12:19:48,539 - INFO - Carregando tabela olist_olist_order_payments_dataset
+2025-12-02 12:19:54,411 - INFO - Tabela olist_olist_order_payments_dataset carregada com sucesso.
+2025-12-02 12:19:54,412 - INFO - Carregando tabela olist_olist_order_reviews_dataset
+2025-12-02 12:19:59,476 - INFO - Tabela olist_olist_order_reviews_dataset carregada com sucesso.
+2025-12-02 12:19:59,477 - INFO - Carregando tabela olist_olist_products_dataset
+2025-12-02 12:20:01,737 - INFO - Tabela olist_olist_products_dataset carregada com sucesso.
+2025-12-02 12:20:01,737 - INFO - Carregando tabela olist_olist_sellers_dataset
+2025-12-02 12:20:01,848 - INFO - Tabela olist_olist_sellers_dataset carregada com sucesso.
+2025-12-02 12:20:01,849 - INFO - Carregando tabela olist_product_category_name_translation
+2025-12-02 12:20:01,872 - INFO - Tabela olist_product_category_name_translation carregada com sucesso.
+2025-12-02 12:20:01,872 - INFO - Carga completa das tabelas no PostgreSQL.
+2025-12-02 12:20:01,872 - INFO - Pipeline ETL finalizado com sucesso.
